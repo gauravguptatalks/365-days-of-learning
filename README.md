@@ -10,6 +10,7 @@ For 365 days I am learning something every day and sharing it here in simple wor
 | Day | Topic | What is inside |
 | --- | --- | --- |
 | 001 | [Python basics](01-python/day-001-python-basics/) | How Python runs your code, names and copies, numbers, text |
+| 002 | [Data structures](01-python/day-002-data-structures/) | Lists, dicts and sets, how fast they are, handy tools |
 
 ## How to use this repo
 
